@@ -1,2 +1,16 @@
-# EMA-IoMT
-EMA-IoMT is an AI-powered healthcare application that assists psychologists in monitoring emotions through facial expressions and voice patterns. It combines CNN, LSTM, and score-level fusion using Python, TensorFlow, Flask, and Librosa to provide real-time emotional insights and personalized audio responses.
+
+1. python 3.11
+
+
+2. need to install ffmpeg lib
+    follow on the steps that in the link
+        https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/
+
+3. create Virtual Environment => python -m venv venv
+
+4. Activate Virtual Environment => .venv\Scripts\Activate
+    Deactivate the Virtual Environment => deactivate (or) .\venv\Scripts\Deactivate
+
+5. Install the requirements => pip install -r requirements.txt
+
+
