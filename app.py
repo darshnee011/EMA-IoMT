@@ -568,7 +568,7 @@ class Config:
     MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16MB max file size
     
     # API Configuration
-    GEMINI_API_KEY = "AIzaSyCQus1klHwjCG2hrNOtGmz0825tBKnqBT8"  # Replace with your actual API key
+    api_key = os.getenv("API_KEY")  # Replace with your actual API key
     
     # Model paths
     FACE_EMOTION_MODEL_PATH = BASE_DIR / 'face_emotion_model.h5'
